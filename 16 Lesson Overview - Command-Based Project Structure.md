@@ -6,7 +6,7 @@ How to use this lesson: read the code, then use the VS Code WPILib command palet
 
 ## What This Lesson Is Really About
 
-This is the point where students stop reading small Java examples and start reading a full robot project. The goal is not to memorize every file. The goal is to recognize the standard shape of a command-based WPILib robot.
+This is the point where you stop reading small Java examples and start reading a full robot project. The goal is not to memorize every file. The goal is to recognize the standard shape of a command-based WPILib robot.
 
 ## New Words
 
@@ -36,4 +36,3 @@ This is the point where students stop reading small Java examples and start read
 ## Success Check
 
 - You can sketch the project structure on paper and explain the job of each part.
-

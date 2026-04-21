@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Simul
 
 ## What This Lesson Is Really About
 
-Students often scatter important robot facts across many classes. This lesson is about deciding which class should own which facts so the code has one clear source of truth instead of several half-correct copies.
+You may scatter important robot facts across many classes. This lesson is about deciding which class should own which facts so the code has one clear source of truth instead of several half-correct copies.
 
 ## New Words
 
@@ -35,4 +35,3 @@ Students often scatter important robot facts across many classes. This lesson is
 ## Success Check
 
 - You can point to one robot fact that is now owned by the correct subsystem.
-

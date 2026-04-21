@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Generics let Java describe a container shape once and then reuse it with different kinds of data. This lesson is here so students stop seeing angle brackets as visual noise and start reading what they mean.
+Generics let Java describe a container shape once and then reuse it with different kinds of data. This lesson is here so you stop seeing angle brackets as visual noise and start reading what they mean.
 
 ## New Words
 
@@ -34,4 +34,3 @@ Generics let Java describe a container shape once and then reuse it with differe
 ## Success Check
 
 - You can explain what `NamedValue<ShooterPreset>` means in plain English.
-

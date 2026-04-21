@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Programs do not run every line in every situation. They choose paths. This lesson is about following those paths carefully so students can predict what the code will do before they ever run it.
+Programs do not run every line in every situation. They choose paths. This lesson is about following those paths carefully so you can predict what the code will do before you ever run it.
 
 ## New Words
 
@@ -35,5 +35,3 @@ Programs do not run every line in every situation. They choose paths. This lesso
 ## Success Check
 
 - You can explain the output of each test without running it first.
-
-

@@ -36,4 +36,3 @@ Robot projects often contain values that should stay fixed and named states that
 ## Success Check
 
 - You can explain why robot projects often gather constants and named states in clear places.
-

@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Programs become easier to test and reuse when classes depend on clear promises instead of one hard-coded implementation. This lesson introduces interfaces and composition so students can see how classes cooperate.
+Programs become easier to test and reuse when classes depend on clear promises instead of one hard-coded implementation. This lesson introduces interfaces and composition so you can see how classes cooperate.
 
 ## New Words
 
@@ -37,4 +37,3 @@ Programs become easier to test and reuse when classes depend on clear promises i
 ## Success Check
 
 - You can explain composition without needing inheritance vocabulary.
-

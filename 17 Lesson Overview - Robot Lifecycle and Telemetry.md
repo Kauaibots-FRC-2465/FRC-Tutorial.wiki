@@ -4,6 +4,8 @@ Branch: `lesson-17-robot-lifecycle-and-telemetry`
 Reading Page: [17 Reading Material: Robot Lifecycle and Telemetry](<17 Reading Material - Robot Lifecycle and Telemetry>)
 How to use this lesson: use the VS Code WPILib command palette and choose `Simulate Robot Code`
 
+Before running the simulator for the first time, read [Using WPILib Simulation](Using-WPILib-Simulation) to understand what opens and how to enable the robot.
+
 ## What This Lesson Is Really About
 
 FRC robots do not run one giant method from start to finish. WPILib calls different methods depending on the robot's mode. This lesson shows that repeating pattern and the information the robot shares with people through the dashboard and console.
@@ -37,4 +39,3 @@ FRC robots do not run one giant method from start to finish. WPILib calls differ
 ## Success Check
 
 - You can explain where one telemetry value is created and where it is displayed.
-

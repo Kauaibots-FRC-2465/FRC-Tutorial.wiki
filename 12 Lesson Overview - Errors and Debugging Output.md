@@ -34,4 +34,3 @@ Beginners often see an error message and stop there. This lesson is about learni
 ## Success Check
 
 - You can point to the line of output that best explains the failure.
-

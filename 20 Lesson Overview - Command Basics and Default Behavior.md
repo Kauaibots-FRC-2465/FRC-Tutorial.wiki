@@ -35,4 +35,3 @@ Commands are how command-based projects ask subsystems to do work. This lesson f
 ## Success Check
 
 - You can explain what happens when the driver stops touching the controls.
-

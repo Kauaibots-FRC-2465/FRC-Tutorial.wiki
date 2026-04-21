@@ -6,7 +6,7 @@ How to use this lesson: use VS Code and the WPILib command palette
 
 ## What This Lesson Is Really About
 
-Students do not need to become Gradle experts, but they do need a mental model of what the build system is doing. This lesson explains what changes when you build, test, or simulate the project.
+You do not need to become a Gradle expert, but you do need a mental model of what the build system is doing. This lesson explains what changes when you build, test, or simulate the project.
 
 ## New Words
 
@@ -41,4 +41,3 @@ Students do not need to become Gradle experts, but they do need a mental model o
 ## Success Check
 
 - You can explain what changes when you choose `Build Robot Code`, `Test Robot Code`, and `Simulate Robot Code`.
-

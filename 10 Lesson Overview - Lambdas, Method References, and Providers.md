@@ -35,4 +35,3 @@ Sometimes a class should store a value. Other times it should ask for the curren
 ## Success Check
 
 - You can explain the difference between handing a class a value and handing it a provider.
-

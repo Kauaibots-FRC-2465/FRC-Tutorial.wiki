@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-AI can help draft code, but it is not allowed to replace understanding. This lesson shows students how to ask for a small feature, read the answer carefully, and judge whether the result fits the project they already understand.
+AI can help draft code, but it is not allowed to replace understanding. This lesson shows you how to ask for a small feature, read the answer carefully, and judge whether the result fits the project you already understand.
 
 ## New Words
 
@@ -34,4 +34,3 @@ AI can help draft code, but it is not allowed to replace understanding. This les
 ## Success Check
 
 - You can explain the feature in plain English and identify where you would test it.
-

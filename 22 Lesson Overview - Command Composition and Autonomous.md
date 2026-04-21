@@ -35,4 +35,3 @@ Autonomous routines are not one giant block of code. They are usually built by c
 ## Success Check
 
 - You can trace the full action order of `Score and Leave`.
-

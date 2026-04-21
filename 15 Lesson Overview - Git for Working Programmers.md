@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code Source Control view and Git Graph
 
 ## What This Lesson Is Really About
 
-By this point, students are moving between lessons and making their own changes. Git is the tool that keeps that work organized. This lesson focuses on the small set of Git ideas students need every day, using the VS Code Source Control view and Git Graph instead of terminal commands.
+By this point, you are moving between lessons and making your own changes. Git is the tool that keeps that work organized. This lesson focuses on the small set of Git ideas you need every day, using the VS Code Source Control view and Git Graph instead of terminal commands.
 
 ## New Words
 
@@ -36,4 +36,3 @@ By this point, students are moving between lessons and making their own changes.
 ## Success Check
 
 - You can move between lessons with Source Control and Git Graph without losing your work.
-

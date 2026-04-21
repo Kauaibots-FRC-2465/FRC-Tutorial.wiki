@@ -38,4 +38,3 @@ Measurements are only useful if you know what they mean and where they came from
 ## Success Check
 
 - You can explain how one arm angle or drive distance value moves through the program.
-
