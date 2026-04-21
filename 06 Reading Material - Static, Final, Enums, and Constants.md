@@ -1,14 +1,14 @@
 # 06 Reading Material: Static, Final, Enums, and Constants
 
-## Big Picture
+## Core Ideas
 
-As programs grow, you need better ways to represent values that should stay stable and categories that should stay clear. This lesson introduces several Java tools that help with that job: `static`, `final`, constants, and enums. These ideas are about organization as much as syntax. They help code express what should vary and what should remain fixed.
+As programs grow, you need better ways to represent values that should stay stable and categories that should stay clear. Several Java tools help with that job: `static`, `final`, constants, and enums. These ideas are about organization as much as syntax. They help code express what should vary and what should remain fixed.
 
 Beginners often write numbers or strings directly into the code wherever they are needed. That works in tiny examples, but it becomes hard to read and hard to maintain in larger programs. If the same number appears in five places, a reader may not know whether those uses are supposed to match. If a value has no meaningful name, a teammate may not know what it represents. Constants and enums solve part of that problem by replacing mystery values with named ideas.
 
 `static` and `final` also help communicate intent. They tell the reader something about how a piece of information is supposed to be used. Good code is not only code that runs. Good code also gives honest signals about what is stable, what is shared, and what is allowed to change.
 
-## Key Terms
+## Vocabulary
 
 - `static`: belonging to the class rather than one object instance
 - `final`: not meant to be reassigned after it is set
@@ -48,16 +48,3 @@ An enum is a type whose values come from a small fixed list of named options. Yo
 Enums help because they make the allowed states explicit. Instead of wondering whether any string might appear, the reader knows the possible choices are limited and named. This improves readability and also helps the compiler catch mistakes. A misspelled category in a string is easy to miss. A wrong enum value is easier for the compiler and the programmer to detect.
 
 Enums are common in robot code because systems often have modes, states, or operating choices. Named categories are easier to discuss in meetings too. A team can talk about "the shooter being in `SPINNING_UP`" much more clearly than talking about "the mode where the number is 2."
-
-## Why This Matters For FRC
-
-FRC projects benefit from stable names because you will constantly read code written by your teammates. Constants prevent the code from becoming a pile of unexplained values. Enums prevent state-like ideas from turning into messy strings and integers. `static` and `final` help communicate whether something is shared, fixed, or meant to be configured in one place.
-
-These tools also prepare you for later architecture. Subsystems often depend on constants. Commands may respond differently based on enum values. Telemetry and testing become clearer when names replace magic values. This lesson is really about making intent visible.
-
-## Before You Move On
-
-- You should know the difference between `static` members and instance members.
-- You should understand that `final` prevents reassignment, but does not always guarantee deep immutability.
-- You should know why constants are better than unexplained literal values.
-- You should understand how enums represent a fixed set of named choices.

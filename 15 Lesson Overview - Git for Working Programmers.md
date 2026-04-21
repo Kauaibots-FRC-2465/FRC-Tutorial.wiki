@@ -2,21 +2,17 @@
 
 Branch: `lesson-15-git-for-working-programmers`
 Reading Page: [15 Reading Material: Git for Working Programmers](<15 Reading Material - Git for Working Programmers>)
-How to use this lesson: use the VS Code Source Control view and Git Graph
+Run: use the VS Code Source Control view and Git Graph
 
-## What This Lesson Is Really About
-
-By this point, you are moving between lessons and making your own changes. Git is the tool that keeps that work organized. This lesson focuses on the small set of Git ideas you need every day, using the VS Code Source Control view and Git Graph instead of terminal commands.
-
-## New Words
+## Vocabulary
 
 - branch: a saved line of project history
 - Source Control view: the Git view in the VS Code activity bar
-- Git Graph: the extension used in this course to view branches and commit history
+- Git Graph: the extension used here to view branches and commit history
 - stage: mark a change for the next commit
 - commit: a saved snapshot of your work
 
-## Goals
+## Topics
 
 - Move safely between lesson branches.
 - Read changed files and staged files in the Source Control view.
@@ -27,12 +23,8 @@ By this point, you are moving between lessons and making your own changes. Git i
 - `README.md`
 - [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet)
 
-## Focus Questions
+## Questions to Answer
 
 - What is changed, staged, or committed?
 - When is it safe to switch lesson branches?
 - What should a commit message communicate?
-
-## Success Check
-
-- You can move between lessons with Source Control and Git Graph without losing your work.

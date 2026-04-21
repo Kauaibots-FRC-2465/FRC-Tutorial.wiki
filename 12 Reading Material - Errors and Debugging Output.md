@@ -1,14 +1,14 @@
 # 12 Reading Material: Errors and Debugging Output
 
-## Big Picture
+## Core Ideas
 
-Programming becomes much less stressful when you stop seeing errors as personal failure and start seeing them as information. This lesson is about reading what the tools and the program are already telling you. Compiler errors, runtime exceptions, stack traces, warnings, and log messages are all forms of communication. Good debuggers learn to interpret that communication instead of reacting to it emotionally.
+Programming becomes much less stressful when you stop seeing errors as personal failure and start seeing them as information. The important skill is reading what the tools and the program are already telling you. Compiler errors, runtime exceptions, stack traces, warnings, and log messages are all forms of communication. Good debuggers learn to interpret that communication instead of reacting to it emotionally.
 
-You do not need to know every error message in advance. They need a method for reading them. What kind of error is this? When did it happen? Which file and line does it point to? What was the program trying to do? These questions turn an intimidating block of text into a smaller investigation.
+You do not need to know every error message in advance. You need a method for reading them. What kind of error is this? When did it happen? Which file and line does it point to? What was the program trying to do? These questions turn an intimidating block of text into a smaller investigation.
 
 Debugging output also includes messages that are not full errors. Console lines, dashboard values, and other traces can help you understand whether the program is taking the path you expect. In that sense, debugging is not only about responding after something breaks. It is also about making program behavior visible while it runs.
 
-## Key Terms
+## Vocabulary
 
 - compiler error: a problem that stops the code from building
 - runtime exception: a problem that happens while the program is running
@@ -46,16 +46,3 @@ This is one reason telemetry and logging matter in robot code. When a robot does
 A strong beginner process is: reproduce the problem, identify what kind of problem it is, read the exact message carefully, find the relevant file and line, inspect the values and assumptions involved, make one focused change, and then verify whether the problem is actually fixed. This process is calmer and more reliable than randomly changing many lines at once.
 
 You should especially avoid the habit of "fixing" errors by trial and error without understanding them. That sometimes produces a working result, but it does not build knowledge. Debugging is a reading skill as much as a writing skill.
-
-## Why This Matters For FRC
-
-Robot programming adds extra pressure because behavior happens in a physical system. A mechanism may move wrong, not move at all, or behave inconsistently. You need to use build output, test output, console logs, and dashboard values together to understand what the software believed at each step.
-
-If you can read errors calmly and use debugging output intentionally, you will be much more effective during both class and build season. This lesson is really about replacing panic with process.
-
-## Before You Move On
-
-- You should know the difference between compiler errors and runtime exceptions.
-- You should understand that a stack trace is a clue about the path that led to failure.
-- You should know why logging and dashboard output help reveal invisible program behavior.
-- You should be able to describe a simple, methodical debugging process.

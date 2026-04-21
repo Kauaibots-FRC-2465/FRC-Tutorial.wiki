@@ -1,14 +1,14 @@
 # 15 Reading Material: Git for Working Programmers
 
-## Big Picture
+## Core Ideas
 
-Git is the tool that records project history and supports branching collaboration. In this course, you are using Git mostly through VS Code Source Control and Git Graph, not through the command line. That is fine. The important part is understanding the concepts clearly enough that the interface makes sense.
+Git is the tool that records project history and supports branching collaboration. Here, Git is used mostly through VS Code Source Control and Git Graph, not through the command line. That is fine. The important part is understanding the concepts clearly enough that the interface makes sense.
 
 Version control matters because programming is not a straight line. You make changes, compare versions, return to earlier ideas, and collaborate with other people. Git keeps track of those changes in a structured way. Without version control, a project quickly turns into a confusing set of renamed folders and accidental overwrites.
 
 You should think of Git as a history and branching system, not just as a way to "upload code." That broader mental model makes the course branch structure much easier to understand.
 
-## Key Terms
+## Vocabulary
 
 - repository: the project plus its saved history
 - commit: a saved point in that history
@@ -27,7 +27,7 @@ Git Graph is useful here because it makes history visible. You can see commits a
 
 ## Branches As Separate Lines of Work
 
-A branch is a named line of development. In this course, branches are also used as lesson snapshots. You should remember that a branch is not a completely separate project sitting in another folder. It is another view of the same repository's history. Switching branches changes which version of the files appears in the working tree.
+A branch is a named line of development. Here, branches are also used as lesson snapshots. You should remember that a branch is not a completely separate project sitting in another folder. It is another view of the same repository's history. Switching branches changes which version of the files appears in the working tree.
 
 This makes branches useful for experimentation and instruction. A lesson branch can show one stage of the course. A feature branch can hold one new change without disturbing other work. Branching lets teams organize work without everything happening directly on the same version at once.
 
@@ -46,16 +46,3 @@ This is one reason small commits are so valuable. Small, focused commits produce
 Good Git habits are mostly about clarity. Work from the correct branch. Notice when files are modified unexpectedly. Commit related changes together. Write commit messages that say what changed. Read the diff before assuming the change is what you intended. These are not fancy habits. They are reliability habits.
 
 You should also know that merge conflicts are not a sign of disaster. A merge conflict means Git found overlapping changes it could not combine automatically. That is a coordination problem to solve carefully, not a reason to panic. The best way to reduce conflicts is good communication and smaller, clearer changes.
-
-## Why This Matters For FRC
-
-FRC projects are team projects. You may be working on controller bindings while your teammates work on subsystems, testing, and documentation at the same time. Git keeps that work from becoming chaos. It also gives teams the confidence to experiment, because earlier versions are still recorded.
-
-In this course specifically, Git is also the delivery system for the lessons themselves. You cannot fully participate in a branch-based course without understanding what a branch, commit, and diff actually mean.
-
-## Before You Move On
-
-- You should know what repositories, commits, branches, staging, and diffs are.
-- You should understand that the course uses branches as lesson snapshots.
-- You should know why small, focused commits make history easier to use.
-- You should understand that merge conflicts are solvable coordination problems, not proof that the project is ruined.

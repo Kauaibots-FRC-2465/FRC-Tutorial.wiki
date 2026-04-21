@@ -1,14 +1,14 @@
 # 11 Reading Material: Mutability, Immutability, and Object Lifetime
 
-## Big Picture
+## Core Ideas
 
-Programs do not just store data. They also decide how that data is allowed to change. Some objects are mutable, which means their internal data can change after creation. Others are immutable, which means their meaningful contents stay fixed. This lesson explains why that distinction matters and how it connects to object lifetime and garbage collection.
+Programs do not just store data. They also decide how that data is allowed to change. Some objects are mutable, which means their internal data can change after creation. Others are immutable, which means their meaningful contents stay fixed. The important question is why that distinction matters and how it connects to object lifetime and garbage collection.
 
 You may first meet change only through variable reassignment. But object design adds a second layer: even if a reference stays the same, the object it refers to may or may not change internally. This is one reason `final` and immutability are not the same thing. A reference can remain fixed while the object behind it continues to change.
 
 Understanding mutability is important because bugs often come from unexpected shared change. If two parts of the program are using the same mutable object, one part may change it in a way the other part did not expect. Immutability reduces that risk, but it is not always the right answer for every situation. You need a balanced, practical view.
 
-## Key Terms
+## Vocabulary
 
 - mutable: able to change after creation
 - immutable: not intended to change after creation
@@ -47,21 +47,8 @@ The practical reading question is simple: is this object shared, and if so, who 
 
 An object's lifetime is the span during which the program keeps using it. Some objects exist briefly and then disappear. Others live for most of the program. Java manages memory automatically through garbage collection, which means the programmer usually does not manually delete objects. When an object is no longer reachable from the live parts of the program, Java may reclaim its memory later.
 
-You do not need a low-level memory-management course to use this well. The practical lesson is that object creation has a cost, object retention has a cost, and neither should be ignored. Most of the time, Java's automatic management is a benefit. But you should still be aware of when you are creating many short-lived objects and whether that is necessary.
+A low-level memory-management course is not required here. The practical point is that object creation has a cost, object retention has a cost, and neither should be ignored. Most of the time, Java's automatic management is a benefit. But you should still be aware of when you are creating many short-lived objects and whether that is necessary.
 
 In robot code, this matters because some code runs repeatedly. If a loop creates large amounts of unnecessary temporary data every cycle, that may create avoidable pressure on the runtime. The goal is not to become afraid of creating objects. The goal is to be intentional rather than careless.
 
 There is a specific FRC concern here. In WPILib, periodic methods run approximately every 20 milliseconds — around 50 times per second. If those methods create new objects on every call without reusing them, Java has to collect and reclaim that memory repeatedly. That cleanup is not free, and in a real-time system it can interfere with timing. The practical habit is: objects that represent stable tools, configurations, or subsystem state belong in fields, created once and reused. Temporary objects created inside periodic methods should be avoided when the same result could come from a reusable field.
-
-## Why This Matters For FRC
-
-Robot code naturally mixes mutable and immutable ideas. Configuration values, preset objects, and measurement snapshots may be good candidates for immutability. Live measurements, updates from the environment, and progress information are often mutable. If you understand the difference, you can design cleaner boundaries and predict bugs more accurately.
-
-This lesson also prepares you for later architecture topics. Fake IO, telemetry, and the later FRC framework lessons all depend on clear decisions about what should change, who should own that changing information, and how long particular objects should live.
-
-## Before You Move On
-
-- You should know the difference between mutable and immutable objects.
-- You should understand that `final` and immutability are related but not identical ideas.
-- You should know what aliasing is and why shared mutable objects can be risky.
-- You should understand object lifetime and the basic role of garbage collection.

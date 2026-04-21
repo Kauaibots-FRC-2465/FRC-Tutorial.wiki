@@ -1,14 +1,14 @@
 # 22 Reading Material: Command Composition and Autonomous
 
-## Big Picture
+## Core Ideas
 
-Once you understand single commands, the next step is combining them into larger behaviors. That is what command composition does. It lets the program build sequences, parallel groups, and other structured combinations from smaller command pieces. This is especially important in autonomous mode, where the robot often needs to perform several planned actions in a deliberate order.
+After single commands, the next step is combining them into larger behaviors. That is what command composition does. It lets the program build sequences, parallel groups, and other structured combinations from smaller command pieces. This is especially important in autonomous mode, where the robot often needs to perform several planned actions in a deliberate order.
 
 Composition matters because a large robot behavior is usually easier to understand when it is built from smaller named actions. Instead of one giant command trying to do everything, the project can assemble a larger behavior from simpler parts. This is the same design idea you have already seen in other forms: break complexity into meaningful pieces.
 
 Autonomous programming depends on this kind of structure. A good autonomous routine is not just "run many lines of code somehow." It is a carefully organized behavior plan.
 
-## Key Terms
+## Vocabulary
 
 - composition: combining smaller commands into larger behavior
 - sequence: commands that run one after another
@@ -38,16 +38,3 @@ Autonomous mode is where composition becomes especially visible. The robot may n
 You should not think of autonomous as a totally separate world from the rest of command-based design. It uses the same ideas: commands, requirements, scheduling, and structure. The difference is that the action flow is driven by a preplanned routine instead of by live driver input.
 
 Choosers matter here because teams often want several autonomous options. A chooser lets the robot or operators select which prepared routine should run. That keeps autonomous flexible without mixing all options together in one confusing method.
-
-## Why This Matters For FRC
-
-Autonomous performance is one of the most visible places where robot architecture shows its quality. A team with well-composed commands can build, test, and revise autonomous routines more easily. A team with tangled action logic often struggles to change one step without breaking several others.
-
-This lesson also reinforces a major course theme: architecture matters because it supports understanding. Composition gives you a way to read large robot behaviors as organized plans instead of unstructured code blobs.
-
-## Before You Move On
-
-- You should know what command composition is and why it helps.
-- You should understand the difference between sequential and parallel composition.
-- You should know what a deadline-style group is in broad terms.
-- You should understand why autonomous behavior is easier to manage when built from smaller commands.

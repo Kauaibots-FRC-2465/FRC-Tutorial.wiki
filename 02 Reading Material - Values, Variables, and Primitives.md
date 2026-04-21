@@ -1,14 +1,14 @@
 # 02 Reading Material: Values, Variables, and Primitives
 
-## Big Picture
+## Core Ideas
 
-Programming starts with information. A program has to store numbers, remember yes-or-no decisions, compare one value to another, and update those values as the program runs. In Java, the simplest built-in pieces of information are called primitive values. To work with those values, programmers place them in variables. This lesson is about learning that language clearly enough that the code stops looking like random symbols and starts looking like named pieces of information moving through a system.
+Programming starts with information. A program has to store numbers, remember yes-or-no decisions, compare one value to another, and update those values as the program runs. In Java, the simplest built-in pieces of information are called primitive values. To work with those values, programmers place them in variables. Learning this language clearly makes code look less like random symbols and more like named pieces of information moving through a system.
 
 A value is the information itself. The number `5` is a value. The decimal `3.14` is a value. The answer `true` is a value. A variable is a name that the program uses to refer to one of those values. If a program stores a speed in a variable called `driveSpeed`, the variable name tells the reader what the number means. Good variable names turn code from a puzzle into a sentence.
 
 Java cares strongly about types. A type tells the compiler what kind of value a variable is allowed to hold. That can feel strict at first, but it is useful. If a variable is supposed to store a whole number, Java can catch mistakes where the programmer tries to use it in a way that does not match that kind of information. The type system is not there to annoy beginners. It is there to help them make fewer silent mistakes.
 
-## Key Terms
+## Vocabulary
 
 - value: the actual piece of information, such as `7`, `false`, or `2.5`
 - variable: a named place that stores a value
@@ -43,19 +43,6 @@ You should also know that the same number can mean very different things dependi
 
 ## Common Beginner Mistakes
 
-One common mistake is assuming a variable name and its current value are the same thing. They are not. Another mistake is forgetting that type affects how operations behave. For example, using whole-number arithmetic when decimal precision is needed can produce surprising results. You do not need to memorize every rule immediately, but you should expect type choices to matter.
+One common mistake is assuming a variable name and its current value are the same thing. They are not. Another mistake is forgetting that type affects how operations behave. For example, using whole-number arithmetic when decimal precision is needed can produce surprising results. You should expect type choices to matter, even before every rule is memorized.
 
-Another common mistake is using unclear names. A variable called `x` may be acceptable in a tiny math example, but in larger programs it usually hides meaning. You who names values based on their purpose will understand their own code more easily later. This matters even more in team programming, where a teammate may need to read and modify the code days or weeks later.
-
-## Why This Matters For FRC
-
-Robot programs are full of values: motor outputs, sensor readings, timing values, controller inputs, limits, tolerances, and flags that describe the robot's current situation. Before you can understand the later robot-architecture lessons, you need to be comfortable with the idea that a program is constantly storing, updating, and comparing values.
-
-Primitive types are especially common in robotics because the robot interacts with physical quantities. Speed, distance, angle, voltage, and timing all begin as values in code. If you can read variables and primitive types confidently, later lessons on sensor data, commands, and testing will feel much more natural.
-
-## Before You Move On
-
-- You should know the difference between a value and a variable.
-- You should understand what `int`, `double`, and `boolean` are used for.
-- You should know that assignment stores a value and that expressions produce values.
-- You should be able to explain why type and variable naming both help prevent mistakes.
+Another common mistake is using unclear names. A variable called `x` may be acceptable in a tiny math example, but in larger programs it usually hides meaning. Programmers who name values based on their purpose understand their own code more easily later. This matters even more in team programming, where a teammate may need to read and modify the code days or weeks later.

@@ -1,14 +1,14 @@
 # 25 Reading Material: AI-Assisted Feature Design
 
-## Big Picture
+## Core Ideas
 
-AI can help you generate ideas, draft code, explain unfamiliar patterns, and compare design options. It can also create confusion if you treat confident output as proof that the code is good. This lesson is about using AI as a design assistant rather than as a substitute for understanding.
+AI can help you generate ideas, draft code, explain unfamiliar patterns, and compare design options. It can also create confusion if you treat confident output as proof that the code is good. The important idea here is using AI as a design assistant rather than as a substitute for understanding.
 
-The most important rule is that generated code still has to be read, checked, and verified by humans. A program does not become trustworthy just because an AI wrote it smoothly. You should therefore approach AI the same way they would approach code from any outside source: with curiosity, but also with responsibility.
+The most important rule is that generated code still has to be read, checked, and verified by humans. A program does not become trustworthy just because an AI wrote it smoothly. You should therefore approach AI the same way you would approach code from any outside source: with curiosity, but also with responsibility.
 
-This lesson fits late in the course on purpose. By now you have enough background to ask stronger questions about architecture, state ownership, hardware boundaries, commands, testing, and simulation. That means AI can be used more productively.
+AI becomes much more useful once you can ask stronger questions about architecture, state ownership, hardware boundaries, commands, testing, and simulation.
 
-## Key Terms
+## Vocabulary
 
 - prompt: the instruction given to the AI
 - constraint: a rule or design requirement the generated code should follow
@@ -35,17 +35,11 @@ The goal of review is not to catch the AI "cheating." The goal is to make sure t
 
 Even code that seems reasonable on inspection should be verified. That may mean building it, running tests, checking telemetry, or launching simulation. Verification answers the question, "Does the code behave the way we think it does?" You should treat verification as required, not optional.
 
-This is one of the clearest places where the whole course comes together. AI-assisted work still depends on reading skills, testing, simulation, and architecture judgment. In other words, AI changes the pace of writing, but it does not remove the need for engineering discipline.
-
-## Why This Matters For FRC
-
-FRC teams often work under time pressure. AI can help teams move faster, but speed without understanding is risky. Robots interact with hardware, safety boundaries, and changing match conditions. A team that accepts generated code without serious review may end up debugging more, not less.
-
-Used well, however, AI can support you whether you already feel strong in programming or are still new to it. It can generate alternatives, explain patterns, and accelerate drafting while the humans stay responsible for quality and correctness. That is the course's intended use.
+AI-assisted work still depends on reading skills, testing, simulation, and architecture judgment. AI changes the pace of writing, but it does not remove the need for engineering discipline.
 
 ## A Worked Example
 
-Here is a concrete starting point for this lesson. The tutorial robot does not track how many times the intake has been activated since the robot was enabled. Design and add that feature.
+Here is a concrete starting point. The tutorial robot does not track how many times the intake has been activated since the robot was enabled. Design and add that feature.
 
 Before writing or prompting anything, think through the design yourself first. Which subsystem owns the intake state? Where does the count belong — in the subsystem, in a telemetry class, or somewhere else? Should the count be a field that gets incremented on each activation, or can it be derived from something already tracked? What fake IO behavior would let you write a test that confirms the count increments correctly without any hardware?
 
@@ -53,11 +47,4 @@ Write your answers down. Then prompt an AI tool with those constraints included:
 
 After you receive the output, work through the review checklist. Does the generated code put the count in the right class? Is there any state that lives in the wrong place? Does the code build? Does the test you expected now exist and pass? Does the simulated dashboard show the count changing when you enable the robot and activate the intake?
 
-This process — design first, prompt with constraints, review the output, verify with build and test — is the intended workflow for this lesson and for AI-assisted feature work in general.
-
-## Before You Move On
-
-- You should know that good prompts usually include design constraints, not just feature requests.
-- You should understand that review means reading generated code carefully before trusting it.
-- You should know that verification still matters even if the code looks good.
-- You should understand that AI is a helper, not the authority on whether the code is correct.
+This process — design first, prompt with constraints, review the output, verify with build and test — is a strong workflow for AI-assisted feature work in general.

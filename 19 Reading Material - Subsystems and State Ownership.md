@@ -1,14 +1,14 @@
 # 19 Reading Material: Subsystems and State Ownership
 
-## Big Picture
+## Core Ideas
 
-Subsystems are one of the core organizing ideas in command-based FRC code. They group hardware and behavior around a major robot capability. This lesson adds another design idea that matters just as much: state ownership. A subsystem should not only own hardware. It should also be the main place responsible for certain pieces of robot information.
+Subsystems are one of the core organizing ideas in command-based FRC code. They group hardware and behavior around a major robot capability. Another design idea matters just as much: state ownership. A subsystem should not only own hardware. It should also be the main place responsible for certain pieces of robot information.
 
 State means information the program is currently holding onto, such as a target speed, whether the intake believes it has a game piece, or the most recent measured angle. Ownership means deciding which class is responsible for storing, updating, and answering questions about that information. Without ownership, the same idea tends to get copied into several places, and those copies eventually disagree.
 
-This lesson is therefore about boundaries again, but now at the level of robot capabilities. You should learn to ask not only "Which subsystem owns this hardware?" but also "Which subsystem or class should own this information?"
+The same boundary idea appears again here, but now at the level of robot capabilities. You should learn to ask not only "Which subsystem owns this hardware?" but also "Which subsystem or class should own this information?"
 
-## Key Terms
+## Vocabulary
 
 - subsystem: a major robot capability that owns related hardware and behavior
 - state: information the program is currently remembering
@@ -40,16 +40,3 @@ A subsystem should usually present a clear public surface. Outside code should b
 That does not mean subsystems must hide everything. It means the subsystem should decide what other code truly needs and expose that intentionally. Commands should work with the subsystem's public behavior, not with its hidden implementation details.
 
 This makes the project easier to read. If you know a subsystem is the owner of certain state and hardware, you know where to look when something about that capability changes.
-
-## Why This Matters For FRC
-
-FRC robots are made of interacting capabilities: driving, aiming, intaking, elevating, shooting, climbing, and more. If the state boundaries are unclear, the project becomes fragile very quickly. You may start writing logic in the wrong places, multiple classes may remember the same facts, and debugging becomes slower.
-
-Clear subsystem ownership keeps the codebase understandable under team pressure. It also supports testing, simulation, and command design because the program has well-defined places where behavior and information live.
-
-## Before You Move On
-
-- You should know what state means in a program.
-- You should understand why one class should usually be the main owner of a given piece of state.
-- You should know why duplicated state causes consistency problems.
-- You should understand that subsystems should expose a clear public API instead of letting other code manipulate their internals freely.

@@ -1,14 +1,14 @@
 # 09 Reading Material: Interfaces, Access, and Composition
 
-## Big Picture
+## Core Ideas
 
-As programs get larger, you need better ways to describe roles, control visibility, and connect pieces together without turning everything into one giant class. This lesson introduces three ideas that help do that: interfaces, access control, and composition. These ideas are central to writing code that other people can understand and safely modify.
+As programs get larger, you need better ways to describe roles, control visibility, and connect pieces together without turning everything into one giant class. Three ideas help do that: interfaces, access control, and composition. These ideas are central to writing code that other people can understand and safely modify.
 
 Interfaces answer the question, "What kind of behavior can this thing provide?" Access control answers, "What parts of this class should other code be allowed to touch directly?" Composition answers, "How do we build larger behavior by combining smaller pieces?" These are design ideas, but they are also reading ideas. When you understand them, you can look at a class and understand not only what it does, but how it is meant to fit into a larger system.
 
-This lesson also begins to move you away from the mistaken idea that inheritance is the main tool for structuring object-oriented code. In many modern Java projects, and especially in FRC code, composition is usually the more practical and safer design choice.
+A common mistake is assuming inheritance is the main tool for structuring object-oriented code. In many modern Java projects, and especially in FRC code, composition is usually the more practical and safer design choice.
 
-## Key Terms
+## Vocabulary
 
 - interface: a contract that describes behavior without giving the full implementation
 - access modifier: a keyword such as `public` or `private` that controls visibility
@@ -46,16 +46,3 @@ That does not mean inheritance is never useful. It means you should not assume i
 Good class design often means exposing only the methods that outside code really needs. The inside of the class may store several fields and use several helper methods, but the outside world may need only two or three meaningful operations. This keeps the class easier to use correctly.
 
 You should learn to ask, "What should outside code know about this class, and what should remain internal?" That question pushes you toward better APIs and more readable code. It also prepares you for later robot-design lessons, where boundaries between internal details and public actions matter a great deal.
-
-## Why This Matters For FRC
-
-FRC projects benefit from interfaces because the same higher-level robot logic may need to work with fake IO, simulation, and real hardware. They benefit from access control because internal details should not be freely edited from everywhere. They benefit from composition because robots are naturally assembled from parts: higher-level logic uses IO layers, telemetry helpers, and data sources.
-
-This lesson therefore sits at the bridge between general Java design and practical robot architecture. If you understand interfaces, access control, and composition, you will be better prepared to understand why the course is structured the way it is later on.
-
-## Before You Move On
-
-- You should know that an interface describes behavior without locking in one implementation.
-- You should understand that access modifiers control what outside code can see and use.
-- You should know why composition is often easier to manage than deep inheritance.
-- You should be able to explain why a class should expose a small, clear public API.

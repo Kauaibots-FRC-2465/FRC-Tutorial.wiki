@@ -1,14 +1,14 @@
 # 05 Reading Material: Control Flow and Tracing
 
-## Big Picture
+## Core Ideas
 
-Knowing what individual lines mean is not enough to read a program well. You also have to know which lines actually run, in what order they run, and how the program chooses between different paths. That is what control flow describes. This lesson is about turning code from a static page into a sequence of actions that can be followed step by step.
+Knowing what individual lines mean is not enough to read a program well. You also have to know which lines actually run, in what order they run, and how the program chooses between different paths. That is what control flow describes. Control flow turns code from a static page into a sequence of actions that can be followed step by step.
 
 Beginners often get overwhelmed because they try to understand a whole file all at once. Tracing is the skill that solves that problem. To trace code means to follow the execution path carefully: first this line runs, then a condition is checked, then one branch runs instead of another, then a loop repeats, and so on. Tracing slows the reading process down in a useful way. It replaces guessing with observation.
 
-Control flow matters in every program, but especially in robot code. A robot program is full of decisions. Should the intake run? Is the shooter ready? Which command should respond to this button press? You do not need to know the full robot framework yet to see the pattern. Programs are constantly evaluating conditions and choosing paths.
+Control flow matters in every program, but especially in robot code. A robot program is full of decisions. Should the intake run? Is the shooter ready? Which command should respond to this button press? The pattern is visible even before the full robot framework enters the picture. Programs are constantly evaluating conditions and choosing paths.
 
-## Key Terms
+## Vocabulary
 
 - control flow: the order in which statements execute
 - condition: an expression that produces `true` or `false`
@@ -31,7 +31,7 @@ Loops repeat work. A loop is useful when the same kind of action needs to happen
 
 You should not think of loops as "magic repeating code." A loop is still just control flow with rules. If the stopping condition is clear, a loop becomes much easier to understand. If the stopping condition is unclear or never changes, a loop can become dangerous because it may run longer than expected or even forever.
 
-In many real systems, repeated behavior is not written with a visible `for` or `while` loop in the local code. Instead, a framework may call methods over and over. You will see this later in robot periodic methods and scheduling. That is one reason this lesson matters even before the WPILib lessons begin. The idea of repeated execution shows up in many forms.
+In many real systems, repeated behavior is not written with a visible `for` or `while` loop in the local code. Instead, a framework may call methods over and over. Robot periodic methods and scheduling are later examples of the same idea. The idea of repeated execution shows up in many forms.
 
 ## Tracing As a Reading Skill
 
@@ -46,16 +46,3 @@ A strong tracing habit is to stop after each important step and restate the situ
 One common mistake is reading all branches as if they run, even though only one path will actually happen at a time. Another is forgetting that loop bodies may run many times with different values on each pass. You may also skip the condition itself and look only at the code inside the branches. That usually leads to misunderstanding because the condition is what decides whether the branch matters at all.
 
 Another common problem is tracing too quickly. Programming rewards careful reading more than fast reading. If you slowly follow ten lines correctly, you will often understand more than if you skim fifty lines and guess. This is especially true when conditions depend on previous calculations.
-
-## Why This Matters For FRC
-
-Robot programs are full of control flow. A button may trigger one command if the robot is in one state and a different command in another. A sensor may decide whether a mechanism should keep moving. Autonomous behavior may follow one path until a condition changes and then continue somewhere else. None of that can be read well without tracing.
-
-This lesson also prepares you for debugging. When a robot behaves unexpectedly, the question is often not "What does this method mean?" but "Which path did the program take, and why?" If you can trace control flow, you are much more prepared to answer that question with evidence instead of guesswork.
-
-## Before You Move On
-
-- You should understand that control flow means the order in which code runs.
-- You should know how conditions create branches and how loops repeat work.
-- You should understand tracing as a step-by-step reading process.
-- You should be able to explain why variable changes can affect later branches and loop behavior.

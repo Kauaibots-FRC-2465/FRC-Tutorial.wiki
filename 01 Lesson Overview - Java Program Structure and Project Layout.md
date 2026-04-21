@@ -2,15 +2,9 @@
 
 Branch: `lesson-01-reading-a-java-project`
 Reading Page: [01 Reading Material: Java Program Structure and Project Layout](<01 Reading Material - Java Program Structure and Project Layout>)
-How to use this lesson: reading and discussion
+Run: reading and discussion
 
-## What This Lesson Is Really About
-
-Before you can read a Java project, you need a small amount of Java structure vocabulary. You need to know what a class is, what a method is, what a variable is, and how packages and files fit together. This lesson teaches those basics first and then uses them to make the project layout feel less mysterious. You do not need to understand the FRC framework files yet. Those are taught later in the course.
-
-You will see class, field, and method again in Lesson 04. That lesson goes deeper into exactly how they work. Here, the goal is enough structure to read a Java file and navigate the project — not full mastery.
-
-## New Words
+## Vocabulary
 
 - source file: a file that contains Java code you wrote for the program
 - build file: a file that tells the build system how to create the program
@@ -25,7 +19,7 @@ You will see class, field, and method again in Lesson 04. That lesson goes deepe
 - main class: one of the central Java files the project starts from or relies on
 - support file: a file that helps the project build, configure itself, or organize code
 
-## Goals
+## Topics
 
 - Understand what a class, method, variable, field, and package are at a beginner level.
 - Find where execution starts.
@@ -39,7 +33,7 @@ You will see class, field, and method again in Lesson 04. That lesson goes deepe
 - `src/main/java/frc/tutorial/foundation/ShooterPreset.java`
 - `src/main/java/frc/robot/Main.java`
 - `src/main/java/frc/robot/Robot.java`
-- `src/main/java/frc/robot/RobotContainer.java` just to notice its location and name; its role is taught later
+- `src/main/java/frc/robot/RobotContainer.java` just to notice its location and name
 
 ## Name Styles You Will See
 
@@ -63,7 +57,7 @@ A directory structure is the way folders and files are arranged in a project. In
 
 A class is one of the main building blocks of Java. A class gives a program a way to keep related information and related actions together in one named place. When you open a Java file, the most important first question is often, "What class is this file defining?" Once you know that, the rest of the file feels less random.
 
-A method is something the class knows how to do, or a question the class knows how to answer. If a class needs to calculate a value, report information, or perform an action, that work usually appears in a method. You does not need to understand every Java symbol yet. They do need to know that methods are where behavior is written.
+A method is something the class knows how to do, or a question the class knows how to answer. If a class needs to calculate a value, report information, or perform an action, that work usually appears in a method. You do not need to understand every Java symbol yet. You do need to know that methods are where behavior is written.
 
 A variable is a named place that stores a value. Some variables live inside methods and exist only while that method is running. A field is a variable that belongs to the class or to one object made from that class. Fields are the pieces of information the class keeps track of over time.
 
@@ -75,16 +69,11 @@ When you look at `ShooterPreset.java`, you should mainly notice this shape:
 - the class has methods that return information or answer a question
 - the package statement near the top tells where that class belongs in the project
 
-That is enough structure for this lesson. You do not need control flow details yet. You need to be able to see the outline of a Java file and say, "this is the class name, these are fields, these are methods, and this package tells me where the file belongs."
+That is enough structure for now. The important skill is seeing the outline of a Java file and saying, "this is the class name, these are fields, these are methods, and this package tells me where the file belongs."
 
-## Focus Questions
+## Questions to Answer
 
 - Which file starts the program?
 - Which files are there to build the project, and which files contain Java code?
 - In a simple Java class, which parts are the fields and which parts are the methods?
 - Which files seem central right now, and which files can wait until the later FRC lessons?
-
-## Success Check
-
-- You can explain what a class, field, method, variable, and package are at a beginner level.
-- You can explain where the program starts, where the build files live, and which deeper framework files you can safely postpone for later.

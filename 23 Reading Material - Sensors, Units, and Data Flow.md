@@ -1,14 +1,14 @@
 # 23 Reading Material: Sensors, Units, and Data Flow
 
-## Big Picture
+## Core Ideas
 
 Robots make decisions based on measurements. Those measurements come from sensors, but the raw numbers are only the beginning. You also need to understand units and data flow. Units tell the program what a value means physically. Data flow describes how information moves from a sensor reading to a decision and then to an output or published value.
 
-This lesson matters because many robot bugs are really measurement bugs. The sensor might be read incorrectly, converted incorrectly, interpreted incorrectly, or used in the wrong place. If you understand the full path from measurement to action, you are much better prepared to diagnose these problems.
+Many robot bugs are really measurement bugs. The sensor might be read incorrectly, converted incorrectly, interpreted incorrectly, or used in the wrong place. If you understand the full path from measurement to action, you are much better prepared to diagnose these problems.
 
 Units matter because a number without meaning is dangerous. A value of `2.0` could mean meters, rotations, seconds, volts, or something else entirely. You should get used to asking not only "What is the number?" but also "What is the unit?"
 
-## Key Terms
+## Vocabulary
 
 - sensor: a device or data source that measures part of the robot or environment
 - raw reading: the direct measurement value before interpretation or conversion
@@ -40,16 +40,3 @@ Data flow means asking where information begins, which class reads it, which cla
 This matters because tangled data flow makes debugging difficult. If a sensor value is read in one place, converted in a second, filtered in a third, and acted on in a fourth without clear boundaries, you may struggle to understand where a wrong result first appeared. Cleaner data flow makes investigation easier.
 
 This also connects to subsystem ownership. A subsystem is often the natural home for managing the flow of its own measurements and decisions.
-
-## Why This Matters For FRC
-
-FRC robots depend on sensors for feedback, automation, safety checks, and telemetry. If you understand units and data flow, you are better prepared to tune behavior, interpret dashboard information, and explain why the robot is making the decisions it is making.
-
-This lesson also prepares you for simulation and more advanced control work. A robot cannot be reasoned about well if measurements, units, and decisions are all mixed together without clear flow.
-
-## Before You Move On
-
-- You should know that sensor readings usually need interpretation before they become useful decisions.
-- You should understand why units are essential for honest robot code.
-- You should know what calibration and conversion are in broad terms.
-- You should be able to describe data flow as the path from measurement to action.

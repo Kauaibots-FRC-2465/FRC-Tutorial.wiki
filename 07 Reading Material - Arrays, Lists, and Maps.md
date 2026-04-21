@@ -1,14 +1,14 @@
 # 07 Reading Material: Arrays, Lists, and Maps
 
-## Big Picture
+## Core Ideas
 
-Programs often need to store not just one value, but many related values. A robot might need several sensor readings, several presets, or several named settings. As soon as one variable is not enough, you need a data structure. In this lesson, the three main structures are arrays, lists, and maps. They all store groups of data, but they are designed for different kinds of use.
+Programs often need to store not just one value, but many related values. A robot might need several sensor readings, several presets, or several named settings. As soon as one variable is not enough, you need a data structure. The three main structures here are arrays, lists, and maps. They all store groups of data, but they are designed for different kinds of use.
 
 Choosing a structure is part of expressing an idea clearly. If the order of items matters and the size is fixed, an array may fit well. If the size may change, a list may make more sense. If items need to be found by name or label instead of by position, a map is often the right tool. The point is not to memorize definitions in isolation. The point is to connect each structure to the shape of the problem.
 
 Beginners sometimes treat all collections as interchangeable containers. They are not. The structure chosen affects how easy the code is to read, how easy it is to update values, and what kinds of mistakes are likely to happen. Good programmers choose a structure that matches the way the data will actually be used.
 
-## Key Terms
+## Vocabulary
 
 - array: an ordered fixed-size group of items
 - list: an ordered collection whose size can usually change more easily
@@ -48,16 +48,3 @@ The best structure depends on how the program thinks about the data. If the data
 Another useful question is whether the size is fixed. If the number of items is stable and known in advance, arrays can be perfectly reasonable. If the number may change or convenience matters more, lists are usually more comfortable. If named lookup is central, a map may be best even if the collection is not large.
 
 Good structure choice improves readability. It tells future readers what kind of relationship the stored data has. A list says sequence. A map says lookup by key. An array says ordered fixed shape. Those meanings help the reader before they even look at the contained values.
-
-## Why This Matters For FRC
-
-Robot projects often need grouped data. You may store multiple presets, several sensors, controller mappings, autonomous options, or collections of test cases. The wrong structure can make the code harder to understand than it needs to be. The right structure can make the design almost explain itself.
-
-This lesson also prepares you for later lessons on generics and providers. Collections appear frequently in Java. If you already know the difference between ordered access and keyed lookup, you will be much more ready to understand how those collections are typed and used in larger robot code.
-
-## Before You Move On
-
-- You should know that arrays, lists, and maps all store groups of data, but not in the same way.
-- You should understand that arrays and lists use order and indexes, while maps use keys.
-- You should know how fixed size, changing size, and named lookup affect structure choice.
-- You should be able to explain why the data structure should match the problem instead of being chosen at random.

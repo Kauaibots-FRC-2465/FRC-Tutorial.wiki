@@ -1,14 +1,14 @@
 # 10 Reading Material: Lambdas, Method References, and Providers
 
-## Big Picture
+## Core Ideas
 
-This lesson introduces one of the more modern-feeling parts of Java: passing behavior and live data sources around as values. Lambdas, method references, and provider-style interfaces help code stay flexible. They are common in WPILib and in modern Java APIs, so you need a practical reading model for them.
+One of the more modern-feeling parts of Java is passing behavior and live data sources around as values. Lambdas, method references, and provider-style interfaces help code stay flexible. They are common in WPILib and in modern Java APIs, so you need a practical reading model for them.
 
 The most important idea is that some pieces of code do not just store data. They also store behavior or a way to retrieve data later. A provider can answer a question when asked, such as "What is the current joystick value?" or "Is the trigger pressed right now?" That is different from storing one fixed snapshot. It means the code can ask again later and possibly get a new answer.
 
 You may find this strange at first because it feels less concrete than ordinary variables and methods. The key is to connect it to a simple mental model: a provider is a source of information that can be called when needed, and a lambda is a compact way to define that source.
 
-## Key Terms
+## Vocabulary
 
 - lambda: a short way to define behavior inline
 - method reference: a compact way to refer to an existing method as behavior
@@ -23,7 +23,7 @@ In early Java lessons, you mostly see values such as numbers, booleans, and obje
 
 This is useful when the right answer depends on the moment the value is needed. A joystick position changes over time. A sensor reading changes over time. A button state changes over time. If the code stores only one snapshot, it may quickly become outdated. If the code stores a provider, it can ask for the current value whenever it needs it.
 
-You should therefore distinguish between a value and a source of values. That distinction is one of the main conceptual goals of this lesson.
+You should therefore distinguish between a value and a source of values. That distinction is one of the main ideas in this topic.
 
 ## Lambdas and Method References
 
@@ -52,16 +52,3 @@ Another common mistake is hiding too much logic inside a lambda. Lambdas are hel
 `BooleanSupplier` and `DoubleSupplier` look like they should be the same as `Supplier<Boolean>` and `Supplier<Double>`. They serve the same purpose — supplying a value when asked — but they are different Java types and cannot always be substituted for each other. The reason for the separate types is that generics cannot directly hold primitives like `boolean` and `double`. `BooleanSupplier` returns a raw `boolean` rather than a boxed `Boolean` object, which avoids the autoboxing overhead you read about in Lesson 08. WPILib uses `BooleanSupplier` and `DoubleSupplier` heavily for exactly this reason.
 
 In practice, if you see a method that expects a `BooleanSupplier` and you try to pass a `Supplier<Boolean>`, the compiler will reject it. They are not the same interface even though they behave similarly. Knowing this distinction will save you from a confusing type error later. When you see either style in WPILib code, the idea behind it is the same: someone wants to ask for a value later rather than right now.
-
-## Why This Matters For FRC
-
-Later in the course, WPILib uses suppliers and related interfaces often. Controller input, live measurements, and other changing values all benefit from being asked for later rather than frozen too early. If you understand providers, you can read a lot of robot code that would otherwise feel mysterious.
-
-This lesson also supports the course's fake-IO architecture. Providers help separate logic from specific hardware classes. That makes code easier to simulate, test, and adapt. In other words, this lesson is not just about syntax. It is about designing code that stays flexible as the robot and the course grow.
-
-## Before You Move On
-
-- You should know that lambdas and method references supply behavior, not just data.
-- You should understand the difference between a fixed snapshot and a live provider.
-- You should know the basic purpose of `Supplier<T>`, `BooleanSupplier`, and `DoubleSupplier`.
-- You should be able to explain why providers help with changing inputs and testing.

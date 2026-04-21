@@ -1,14 +1,14 @@
 # 18 Reading Material: Fake IO and Hardware Boundaries
 
-## Big Picture
+## Core Ideas
 
-One of the biggest practical problems in robot programming is that real hardware is not always available. Even when it is available, it is not always the best place to learn, test, or debug every idea. This lesson introduces fake IO and hardware boundaries as a way to solve that problem.
+One of the biggest practical problems in robot programming is that real hardware is not always available. Even when it is available, it is not always the best place to learn, test, or debug every idea. Fake IO and hardware boundaries are one way to solve that problem.
 
 The basic idea is simple. High-level robot logic should not be tangled directly into every hardware call. Instead, the code should create a boundary. On one side is the logic that decides what the robot should do. On the other side is the specific implementation that talks to hardware, simulation, or a fake replacement. This separation lets the same robot logic run in more than one environment.
 
 You should think of this as a design pattern for flexibility. A fake implementation is not "pretending badly." It is a deliberate teaching and testing tool. It allows behavior to be observed, checked, and explained without requiring a full robot every time.
 
-## Key Terms
+## Vocabulary
 
 - IO: input and output, especially communication with hardware
 - hardware boundary: the design line between robot logic and hardware-specific code
@@ -47,19 +47,6 @@ Fake IO is useful, but it is not reality. A fake model can only show what it was
 
 This is not a weakness of the approach. It is simply honesty. The purpose of fake IO is to make many ideas teachable and testable before hardware is involved. Later, simulation and real hardware help close the gap.
 
-## Why This Matters For FRC
-
-FRC teams often have more programmers than robots and more ideas than available test time. Fake IO helps the team keep learning and developing without blocking on hardware access. It also supports better architecture by forcing programmers to think clearly about what their logic actually depends on.
-
-This lesson is one of the keys to making the course work for you at home or away from the robot. It turns "no hardware available" from a full stop into a manageable limitation.
-
 ## A Note on Naming in Real Codebases
 
 This course uses the term "fake IO" and names like `FakeArmIO`. In many real FRC codebases, particularly those following the AdvantageKit logging pattern that has become common in competitive teams, the same idea appears under different names. You may see implementations named `ArmIOSim`, `ArmIOHardware`, or `ArmIOReplayed`. The pattern is the same: one interface, multiple implementations suited for different environments. When you join a team that uses these names, the structure will feel familiar even if the specific words are different.
-
-## Before You Move On
-
-- You should know what a hardware boundary is and why it helps.
-- You should understand that fake IO is a deliberate teaching and testing tool.
-- You should know why separating robot logic from hardware-specific code improves flexibility.
-- You should understand that fake IO is useful but not identical to real hardware.

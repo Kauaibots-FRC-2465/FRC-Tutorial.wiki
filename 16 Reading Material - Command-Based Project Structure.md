@@ -1,14 +1,14 @@
 # 16 Reading Material: Command-Based Project Structure
 
-## Big Picture
+## Core Ideas
 
-This lesson is the doorway from general Java into the structure of a real WPILib command-based robot project. By now you know enough Java to stop treating the robot code as magic. The next step is understanding the major pieces of the framework and how they fit together.
+WPILib command-based projects have a recognizable structure. At this point, the important step is understanding the major pieces of that framework and how they fit together.
 
-Command-based programming organizes robot code around a few main ideas. Subsystems represent major robot capabilities and the hardware they own. Commands represent actions the robot can perform with those subsystems. `RobotContainer` usually wires together the controls and high-level setup. `Robot` connects the project to the robot lifecycle. `Constants` stores stable named values. You do not need to memorize every detail immediately, but they do need a clear map of these roles.
+Command-based programming organizes robot code around a few main ideas. Subsystems represent major robot capabilities and the hardware they own. Commands represent actions the robot can perform with those subsystems. `RobotContainer` usually wires together the controls and high-level setup. `Robot` connects the project to the robot lifecycle. `Constants` stores stable named values. You do not need to memorize every detail immediately, but you do need a clear map of these roles.
 
 The power of this structure is that it separates responsibilities. Instead of one giant file trying to do everything, the project divides robot behavior into clearer pieces. That makes the code more readable, easier to test, and easier to revise.
 
-## Key Terms
+## Vocabulary
 
 - subsystem: a major robot capability that owns related hardware and behavior
 - command: an action or behavior that uses one or more subsystems
@@ -37,17 +37,4 @@ The framework also encourages reuse. A subsystem can support many different comm
 
 You should not try to understand every class at once. A good reading order is to identify the main classes and their roles first. Find `Robot`, `RobotContainer`, and the subsystem and command packages. Ask what each file is responsible for. Then trace one behavior path, such as a controller input leading to a command that uses a subsystem.
 
-This top-down reading strategy matters because the framework is about connections. You are not just reading isolated methods. They are reading how the project is organized. Once that organizational map exists, the details make much more sense.
-
-## Why This Matters For FRC
-
-Command-based programming is one of the standard WPILib project styles teams use. If you understand it, you can read many real FRC codebases, not just the examples in this course. More importantly, you can start modifying robot behavior without having to guess where everything belongs.
-
-This lesson marks an important transition in the course. You are no longer only learning Java as a language. They are learning how Java is used to structure a working robot program.
-
-## Before You Move On
-
-- You should know the main roles of `Robot`, `RobotContainer`, subsystems, commands, and `Constants`.
-- You should understand that command-based structure separates responsibilities across those pieces.
-- You should know why that separation makes the project easier to read and change.
-- You should be able to describe a good top-down strategy for reading a command-based project.
+This top-down reading strategy matters because the framework is about connections. You are not just reading isolated methods. You are reading how the project is organized. Once that organizational map exists, the details make much more sense.

@@ -1,14 +1,14 @@
 # 21 Reading Material: Triggers, Scheduler, and Requirements
 
-## Big Picture
+## Core Ideas
 
 Command-based projects do not run commands randomly. Commands are started, updated, interrupted, and ended through a framework system called the scheduler. Triggers are one of the ways commands get activated, and requirements are how the framework prevents incompatible commands from trying to control the same subsystem at the same time.
 
-This lesson is about understanding that control system. You should stop imagining commands as independent pieces that all run whenever they want. In reality, command-based programming depends on rules. Who requested the command? What subsystem does it need? What is already running? Those questions affect what the scheduler will do.
+The goal here is understanding that control system. You should stop imagining commands as independent pieces that all run whenever they want. In reality, command-based programming depends on rules. Who requested the command? What subsystem does it need? What is already running? Those questions affect what the scheduler will do.
 
 Once you understand these ideas, a lot of seemingly mysterious robot behavior becomes easier to explain. A command may not start because another one already owns the subsystem. A default command may resume because a temporary command ended. A button press may schedule behavior only while a condition remains true. These are scheduler-driven effects.
 
-## Key Terms
+## Vocabulary
 
 - trigger: a condition or input that can schedule command behavior
 - scheduler: the framework system that manages commands over time
@@ -38,16 +38,3 @@ A requirement is a subsystem a command says it needs. This declaration is how th
 You should see requirements as a statement of ownership during action. While the command is active, it is claiming the right to control that subsystem. This is why default commands yield when another command requiring the same subsystem begins.
 
 This rule is one of the most important protections in command-based design. It prevents two behaviors from fighting over one subsystem and producing confusing or unsafe results.
-
-## Why This Matters For FRC
-
-FRC robots are full of competing possible actions. A driver may hold one button while another event occurs. Autonomous may schedule a sequence while defaults still exist. Requirements and scheduler rules keep the robot's action model coherent.
-
-If you understand triggers, the scheduler, and requirements, you can answer much deeper questions about robot behavior. Not just "What does this command do?" but "Why did this command start, stop, or fail to run when I expected it to?"
-
-## Before You Move On
-
-- You should know that triggers are conditions that can schedule commands.
-- You should understand that the scheduler manages command lifecycles and coordination.
-- You should know what requirements are and why they prevent command conflicts.
-- You should be able to explain why interruption and default-command resumption happen.
