@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Classes are easier to understand when you separate the data they store from the work they do. This lesson shows how fields store data, methods do work, and constructors create usable objects.
+You first saw class, field, and method in Lesson 01. This lesson goes deeper. Classes are easier to understand when you separate the data they store from the work they do. Here you will see how fields store data, methods do work, and constructors create valid objects — and why each of those roles matters for the code you will read in later lessons.
 
 ## New Words
 
@@ -36,5 +36,3 @@ Classes are easier to understand when you separate the data they store from the 
 ## Success Check
 
 - You can describe how one `ShooterPreset` object is built and used.
-
-

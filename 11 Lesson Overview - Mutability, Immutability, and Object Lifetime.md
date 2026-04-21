@@ -36,4 +36,3 @@ Some bugs happen because data changes in more places than you expected. This les
 ## Success Check
 
 - You can identify which objects are safer to share broadly and which need tighter control.
-

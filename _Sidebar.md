@@ -3,6 +3,8 @@
 [Glossary](Glossary-Java-and-FRC)
 [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet)
 [AI Prompting and Code Review Checklist](AI-Prompting-and-Code-Review-Checklist)
+[When Something Goes Wrong](When-Something-Goes-Wrong)
+[Using WPILib Simulation](Using-WPILib-Simulation)
 
 ## Lessons
 

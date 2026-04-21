@@ -34,4 +34,3 @@ Tests are not just a way to catch bugs after the fact. They are also a clear way
 ## Success Check
 
 - You can explain why fake inputs are a normal engineering tool, not a shortcut.
-

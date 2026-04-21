@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Robot code constantly works with numbers and true or false decisions. This lesson introduces Java's built-in value types so students can read simple calculations and conditions without treating them as magic.
+Robot code constantly works with numbers and true or false decisions. This lesson introduces Java's built-in value types so you can read simple calculations and conditions without treating them as magic.
 
 ## New Words
 
@@ -34,5 +34,3 @@ Robot code constantly works with numbers and true or false decisions. This lesso
 ## Success Check
 
 - You can read the tests and predict the result before running them.
-
-

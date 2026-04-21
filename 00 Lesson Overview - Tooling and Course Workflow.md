@@ -41,5 +41,3 @@ Before you can learn Java or robot code, you need to know how to open the projec
 ## Success Check
 
 - You can clone the project, build it, switch lesson branches in VS Code, and explain what `main` represents.
-
-

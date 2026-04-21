@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Simul
 
 ## What This Lesson Is Really About
 
-Fake IO is useful, but it does not try to act like real physics. WPILib simulation goes further by modeling how a mechanism responds over time. This lesson explains that loop so students can see how simulated motors lead to simulated sensor readings.
+Fake IO is useful, but it does not try to act like real physics. WPILib simulation goes further by modeling how a mechanism responds over time. This lesson explains that loop so you can see how simulated motors lead to simulated sensor readings.
 
 ## New Words
 
@@ -36,4 +36,3 @@ Fake IO is useful, but it does not try to act like real physics. WPILib simulati
 ## Success Check
 
 - You can describe the full loop from commanded output to simulated mechanism state to dashboard data.
-

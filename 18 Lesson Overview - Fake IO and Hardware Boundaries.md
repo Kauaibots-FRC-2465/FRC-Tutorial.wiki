@@ -35,4 +35,3 @@ Robot code becomes much easier to test when the part that makes decisions is sep
 ## Success Check
 
 - You can explain how the same subsystem can run with different IO implementations.
-

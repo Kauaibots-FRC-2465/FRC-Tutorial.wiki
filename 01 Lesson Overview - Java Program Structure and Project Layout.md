@@ -6,7 +6,9 @@ How to use this lesson: reading and discussion
 
 ## What This Lesson Is Really About
 
-Before students can read a Java project, they need a small amount of Java structure vocabulary. They need to know what a class is, what a method is, what a variable is, and how packages and files fit together. This lesson teaches those basics first and then uses them to make the project layout feel less mysterious. You do not need to understand the FRC framework files yet. Those are taught later in the course.
+Before you can read a Java project, you need a small amount of Java structure vocabulary. You need to know what a class is, what a method is, what a variable is, and how packages and files fit together. This lesson teaches those basics first and then uses them to make the project layout feel less mysterious. You do not need to understand the FRC framework files yet. Those are taught later in the course.
+
+You will see class, field, and method again in Lesson 04. That lesson goes deeper into exactly how they work. Here, the goal is enough structure to read a Java file and navigate the project — not full mastery.
 
 ## New Words
 
@@ -60,21 +62,21 @@ A directory structure is the way folders and files are arranged in a project. In
 
 ## Basic Structure To Notice First
 
-A class is one of the main building blocks of Java. A class gives a program a way to keep related information and related actions together in one named place. When students open a Java file, the most important first question is often, "What class is this file defining?" Once they know that, the rest of the file feels less random.
+A class is one of the main building blocks of Java. A class gives a program a way to keep related information and related actions together in one named place. When you open a Java file, the most important first question is often, "What class is this file defining?" Once you know that, the rest of the file feels less random.
 
-A method is something the class knows how to do, or a question the class knows how to answer. If a class needs to calculate a value, report information, or perform an action, that work usually appears in a method. A student does not need to understand every Java symbol yet. They do need to know that methods are where behavior is written.
+A method is something the class knows how to do, or a question the class knows how to answer. If a class needs to calculate a value, report information, or perform an action, that work usually appears in a method. You does not need to understand every Java symbol yet. They do need to know that methods are where behavior is written.
 
 A variable is a named place that stores a value. Some variables live inside methods and exist only while that method is running. A field is a variable that belongs to the class or to one object made from that class. Fields are the pieces of information the class keeps track of over time.
 
 A package is a named group of related classes. Packages help keep large projects organized. The package statement near the top of the file tells where the class belongs in the project, and that package name usually matches the folder path the file is stored in.
 
-When students look at `ShooterPreset.java`, they should mainly notice this shape:
+When you look at `ShooterPreset.java`, you should mainly notice this shape:
 - one file contains one class
 - the class has fields that store data
 - the class has methods that return information or answer a question
 - the package statement near the top tells where that class belongs in the project
 
-That is enough structure for this lesson. Students do not need control flow details yet. They need to be able to see the outline of a Java file and say, "this is the class name, these are fields, these are methods, and this package tells me where the file belongs."
+That is enough structure for this lesson. You do not need control flow details yet. You need to be able to see the outline of a Java file and say, "this is the class name, these are fields, these are methods, and this package tells me where the file belongs."
 
 ## Focus Questions
 
@@ -87,5 +89,3 @@ That is enough structure for this lesson. Students do not need control flow deta
 
 - You can explain what a class, field, method, variable, and package are at a beginner level.
 - You can explain where the program starts, where the build files live, and which deeper framework files you can safely postpone for later.
-
-

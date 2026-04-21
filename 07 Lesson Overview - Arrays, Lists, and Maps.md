@@ -6,7 +6,7 @@ How to use this lesson: use the VS Code WPILib command palette and choose `Test 
 
 ## What This Lesson Is Really About
 
-Real programs need to store groups of values. This lesson teaches the most common collection shapes students will see in Java so long lines with brackets and angle brackets become readable.
+Real programs need to store groups of values. This lesson teaches the most common collection shapes you will see in Java so long lines with brackets and angle brackets become readable.
 
 ## New Words
 
@@ -35,4 +35,3 @@ Real programs need to store groups of values. This lesson teaches the most commo
 ## Success Check
 
 - You can choose a reasonable data structure for a robot preset table.
-

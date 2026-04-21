@@ -2,11 +2,11 @@
 
 ## Big Picture
 
-Students use VS Code commands such as `Build Robot Code`, `Test Robot Code`, and `Simulate Robot Code`, but there is still an important question underneath those buttons: what system is actually organizing the project so those tasks can happen? In this course, that system is Gradle. Students do not need to drive Gradle directly from the command line, but they should understand what role it plays.
+You use VS Code commands such as `Build Robot Code`, `Test Robot Code`, and `Simulate Robot Code`, but there is still an important question underneath those buttons: what system is actually organizing the project so those tasks can happen? In this course, that system is Gradle. You do not need to drive Gradle directly from the command line, but you should understand what role it plays.
 
-Gradle is the build tool for the project. A build tool helps define how the code is compiled, how dependencies are downloaded and used, how tests are run, and how outputs are assembled. Students can think of it as part of the project's machinery rather than part of the robot's logic. It tells the tools how to turn the source files into something usable.
+Gradle is the build tool for the project. A build tool helps define how the code is compiled, how dependencies are downloaded and used, how tests are run, and how outputs are assembled. You can think of it as part of the project's machinery rather than part of the robot's logic. It tells the tools how to turn the source files into something usable.
 
-Understanding Gradle conceptually matters because it helps students separate robot behavior from project infrastructure. If the build fails, that does not always mean the robot logic is wrong. Sometimes it means the project setup, dependencies, or compile step has a problem. Knowing that difference makes tool output much easier to interpret.
+Understanding Gradle conceptually matters because it helps you separate robot behavior from project infrastructure. If the build fails, that does not always mean the robot logic is wrong. Sometimes it means the project setup, dependencies, or compile step has a problem. Knowing that difference makes tool output much easier to interpret.
 
 ## Key Terms
 
@@ -22,21 +22,21 @@ Understanding Gradle conceptually matters because it helps students separate rob
 
 ## What Gradle Is Doing
 
-Gradle defines the steps needed to work with the project. Building means compiling the source files and checking whether they make sense together. Testing means running the automated test code. Other tasks may package artifacts or prepare code for deployment and simulation. Students do not have to remember every task name to benefit from this idea. The key is that the project already has a formal recipe for how these actions are supposed to happen.
+Gradle defines the steps needed to work with the project. Building means compiling the source files and checking whether they make sense together. Testing means running the automated test code. Other tasks may package artifacts or prepare code for deployment and simulation. You do not have to remember every task name to benefit from this idea. The key is that the project already has a formal recipe for how these actions are supposed to happen.
 
-When students use the WPILib command palette, they are using a student-friendly front end for those underlying build tasks. This is why the command palette can reliably trigger building, testing, and simulation without students typing raw Gradle commands. The editor is calling into the build system on the student's behalf.
+When you use the WPILib command palette, you are using a simpler front end for those underlying build tasks. This is why the command palette can reliably trigger building, testing, and simulation without requiring you to type raw Gradle commands. The editor is calling into the build system on your behalf.
 
 ## Dependencies and Project Setup
 
 Most real Java projects depend on libraries that are not written inside the local project. FRC projects depend on WPILib and often on vendor libraries as well. Gradle helps manage those dependencies so the project knows what code it is allowed to use and where those libraries fit into the build.
 
-This matters because a Java file may compile only if the correct libraries are available. If a class is missing, the cause may not be that the student typed the class name wrong. The cause may be that the project setup or dependency configuration is incomplete. Students do not need deep Gradle knowledge to recognize that this class of problem exists.
+This matters because a Java file may compile only if the correct libraries are available. If a class is missing, the cause may not be that you typed the class name wrong. The cause may be that the project setup or dependency configuration is incomplete. You do not need deep Gradle knowledge to recognize that this class of problem exists.
 
 Gradle also helps keep the project structure organized. Main code and test code live in different source sets. That separation is not arbitrary. It helps the build system know which files are part of the robot program and which are part of the testing layer.
 
 ## Using Multiple Repositories in One Robot Project
 
-Some teams keep one robot project in a single repository. Other teams split reusable code into several repositories and then bring those repositories together into one robot workspace. Your robot project can still build that way, but the setup is more deliberate. The main robot project has to tell Gradle where the local library projects live, and VS Code has to open those folders in the same workspace so students can actually read and edit them.
+Some teams keep one robot project in a single repository. Other teams split reusable code into several repositories and then bring those repositories together into one robot workspace. Your robot project can still build that way, but the setup is more deliberate. The main robot project has to tell Gradle where the local library projects live, and VS Code has to open those folders in the same workspace so you can actually read and edit them.
 
 One common Gradle approach is a composite build. In that pattern, the robot project's `settings.gradle` uses `includeBuild("../Subsystems/WLED")` or similar paths to include local library projects from nearby folders. In your 2026 robot project, the robot `settings.gradle` includes several local projects such as `../Subsystems/WLED`, `../Subsystems/Limelight`, `../Subsystems/BatteryMonitor`, `../Subsystems/Pinpoint`, `../Subsystems/PoseEstimator`, and `../Utilities`.
 
@@ -46,33 +46,33 @@ The robot `build.gradle` then looks normal from the dependency point of view. It
 
 Each included library project also needs to define its own identity clearly. In your subsystem repositories, that identity comes from things like `group = 'frc.kauaibots.subsystems'` and `rootProject.name = 'wled'`. Gradle combines those pieces into coordinates such as `frc.kauaibots.subsystems:wled`. That is why the names in the included projects have to match the names the robot project is asking for.
 
-Your robot project also goes one step further in the `jar` task by declaring dependencies on the included builds' `:jar` tasks. That helps make sure the local libraries are built when the main robot JAR is assembled. Students do not need to memorize that pattern immediately, but they should understand the idea: once a project is split into local library repositories, the robot build may need extra coordination to package everything together.
+Your robot project also goes one step further in the `jar` task by declaring dependencies on the included builds' `:jar` tasks. That helps make sure the local libraries are built when the main robot JAR is assembled. You do not need to memorize that pattern immediately, but you should understand the idea: once a project is split into local library repositories, the robot build may need extra coordination to package everything together.
 
 ## Gradle Is Only Half of the Setup
 
-Students should know that changing the Gradle files is not enough by itself for a smooth day-to-day workflow. VS Code also needs to open the related folders. A `.code-workspace` file can do that by listing the robot folder and each local library folder in one workspace. In your robot project, the workspace file includes the robot folder plus folders such as `../Subsystems/WLED`, `../Subsystems/Pinpoint`, `../Subsystems/PoseEstimator`, `../Subsystems/BatteryMonitor`, `../Subsystems/Limelight`, and `../Utilities`.
+You should know that changing the Gradle files is not enough by itself for a smooth day-to-day workflow. VS Code also needs to open the related folders. A `.code-workspace` file can do that by listing the robot folder and each local library folder in one workspace. In your robot project, the workspace file includes the robot folder plus folders such as `../Subsystems/WLED`, `../Subsystems/Pinpoint`, `../Subsystems/PoseEstimator`, `../Subsystems/BatteryMonitor`, `../Subsystems/Limelight`, and `../Utilities`.
 
-This matters because Gradle can know about those projects even if the editor does not currently have those folders open. If the folders are not in the VS Code workspace, students may still build the project, but they will have a harder time navigating, searching, editing, and understanding the included library code. So the practical rule is this: update the Gradle files so the build knows about the libraries, and update the workspace file so the editor knows about the folders.
+This matters because Gradle can know about those projects even if the editor does not currently have those folders open. If the folders are not in the VS Code workspace, you may still be able to build the project, but you will have a harder time navigating, searching, editing, and understanding the included library code. So the practical rule is this: update the Gradle files so the build knows about the libraries, and update the workspace file so the editor knows about the folders.
 
 ## Generated Output and the Build Folder
 
-When Gradle runs tasks, it creates output. That output often goes into the `build` folder. Students should think of these files as generated artifacts, not hand-edited source code. If the build system can regenerate them, they should usually not be treated like normal project files.
+When Gradle runs tasks, it creates output. That output often goes into the `build` folder. You should think of these files as generated artifacts, not hand-edited source code. If the build system can regenerate them, they should usually not be treated like normal project files.
 
-This is why `.gitignore` often excludes many generated files. Teams want to keep the repository focused on source and configuration rather than on automatically recreated outputs. Understanding that distinction helps students interpret the file tree more accurately.
+This is why `.gitignore` often excludes many generated files. Teams want to keep the repository focused on source and configuration rather than on automatically recreated outputs. Understanding that distinction helps you interpret the file tree more accurately.
 
-## Why Students Should Care
+## Why This Matters To You
 
-Students do not need to become build engineers to benefit from this lesson. They only need a working mental model. If the editor can build, test, and simulate the project, it is because the project has formal instructions for how those things happen. If one of those steps breaks, the problem may live in project setup as well as in source code.
+You do not need to become build engineers to benefit from this lesson. They only need a working mental model. If the editor can build, test, and simulate the project, it is because the project has formal instructions for how those things happen. If one of those steps breaks, the problem may live in project setup as well as in source code.
 
-This perspective also helps students become less dependent on magic. The build button is useful, but it is not magic. It is a named action backed by a build system. That understanding makes the tooling feel more trustworthy and less mysterious.
+This perspective also helps you become less dependent on magic. The build button is useful, but it is not magic. It is a named action backed by a build system. That understanding makes the tooling feel more trustworthy and less mysterious.
 
 ## Why This Matters For FRC
 
-FRC projects depend heavily on tooling. Libraries, simulation support, tests, deployment, and build outputs all rely on project configuration working correctly. Students who understand Gradle conceptually are better prepared to troubleshoot project-level problems and less likely to confuse build issues with robot logic issues.
+FRC projects depend heavily on tooling. Libraries, simulation support, tests, deployment, and build outputs all rely on project configuration working correctly. If you understand Gradle conceptually, you are better prepared to troubleshoot project-level problems and less likely to confuse build issues with robot logic issues.
 
-This lesson also supports teamwork. When several students are working in the same repository, consistent build behavior matters. A team needs shared project machinery, not just shared source files.
+This lesson also supports teamwork. When you and your teammates are working in the same repository, consistent build behavior matters. A team needs shared project machinery, not just shared source files.
 
-For teams that split code into several repositories, this lesson matters even more. The robot project may look like one codebase when opened in VS Code, but behind the scenes it is actually several Gradle projects and several Git repositories working together. Students who understand that will be much less confused when they switch between robot code, shared utilities, and subsystem libraries.
+For teams that split code into several repositories, this lesson matters even more. The robot project may look like one codebase when opened in VS Code, but behind the scenes it is actually several Gradle projects and several Git repositories working together. If you understand that, you will be much less confused when you switch between robot code, shared utilities, and subsystem libraries.
 
 ## Before You Move On
 
@@ -82,4 +82,3 @@ For teams that split code into several repositories, this lesson matters even mo
 - You should understand the basic idea of using `includeBuild(...)` and dependency substitution to bring local library repositories into one robot project.
 - You should know that opening those library folders in the VS Code workspace is a separate step from editing the Gradle files.
 - You should understand why a build problem is not always the same thing as a robot-logic problem.
-

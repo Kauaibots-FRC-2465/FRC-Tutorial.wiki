@@ -34,5 +34,3 @@ Not every variable directly holds its value. Some variables point to an object i
 ## Success Check
 
 - You can explain the difference between equal text and the same object reference.
-
-

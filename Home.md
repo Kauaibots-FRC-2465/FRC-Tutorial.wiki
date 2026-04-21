@@ -6,11 +6,15 @@ It is written for students who may be completely new to Java and new to robot co
 
 ## How To Use The Course
 
+Before starting, read the [Course Map](Course-Map) to understand the four phases of the course and where each lesson fits.
+
 1. Clone the repository. Cloning means making your own copy of the project on your computer.
 2. Open the VS Code Source Control view in the activity bar and use Git Graph or the branch picker to switch to the branch for the lesson you want. That branch is the saved version of the code for that lesson.
 3. Read the matching wiki page.
 4. Run the project with the steps listed on that page.
 5. Make small changes and check the result before moving on.
+
+If something fails or behaves unexpectedly, see [When Something Goes Wrong](When-Something-Goes-Wrong) for a guide to the most common error situations.
 
 ## Course Structure
 
@@ -36,10 +40,12 @@ It is written for students who may be completely new to Java and new to robot co
 
 ## Main Reference Pages
 
-- `Course-Map`
-- `Glossary-Java-and-FRC`
-- `Git-and-Gradle-Cheat-Sheet`
-- `AI-Prompting-and-Code-Review-Checklist`
+- [Course Map](Course-Map) — four-phase course structure; read this first
+- [Glossary](Glossary-Java-and-FRC) — definitions for every key term used in the course
+- [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet) — quick reference for commands and tools
+- [AI Prompting and Code Review Checklist](AI-Prompting-and-Code-Review-Checklist) — for Lessons 25–26
+- [When Something Goes Wrong](When-Something-Goes-Wrong) — troubleshooting guide for build, test, and simulation errors
+- [Using WPILib Simulation](Using-WPILib-Simulation) — how to start the simulator and interact with it (read before Lesson 17)
 
 Each lesson has two pages in the wiki menu:
 - `01 Lesson Overview: ...`: the short guide page for that lesson
