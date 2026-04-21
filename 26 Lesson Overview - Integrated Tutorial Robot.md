@@ -22,7 +22,7 @@ This final lesson is where you stop looking at isolated topics and start reading
 
 ## Read First
 
-- `course/Course-Map.md`
+- [Course Map](Course-Map)
 - `src/main/java/frc/robot`
 - `src/test/java/frc/robot/telemetry/RobotStatusPublisherTest.java`
 

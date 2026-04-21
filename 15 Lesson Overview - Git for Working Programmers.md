@@ -25,7 +25,7 @@ By this point, you are moving between lessons and making your own changes. Git i
 ## Read First
 
 - `README.md`
-- `course/Git-Quick-Reference.md`
+- [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet)
 
 ## Focus Questions
 

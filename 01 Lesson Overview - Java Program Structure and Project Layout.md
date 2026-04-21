@@ -36,7 +36,6 @@ You will see class, field, and method again in Lesson 04. That lesson goes deepe
 
 ## Read First
 
-- `course/Project-Map.md`
 - `src/main/java/frc/tutorial/foundation/ShooterPreset.java`
 - `src/main/java/frc/robot/Main.java`
 - `src/main/java/frc/robot/Robot.java`

@@ -45,11 +45,11 @@ Switching lesson branches is one of the most common things you will do in this c
 
 When you switch branches, Git replaces the project files with the saved version of the other branch. If you have changed files since the last commit, Git will warn you that you have uncommitted changes. You have two options.
 
-If you want to keep the changes you made, commit them first. Open the Source Control view in the VS Code activity bar. Write a short message in the commit message box — something like "my notes from lesson 02" is enough. Press the checkmark button or click Commit. That saves your current state to the branch history before you switch.
+If you want to keep the changes you made, do not commit them directly on the lesson branch. First create your own branch from the current lesson branch in Git Graph or from the branch picker, switch to that new branch, and then commit your work there. That keeps the course lesson branches as clean checkpoints and gives you a safe place to save your own progress.
 
 If you want to discard the changes and start fresh, right-click the changed files in the Source Control view and choose "Discard Changes," or use "Discard All Changes" from the three-dot menu. This throws away local edits and returns the files to their last committed state. Be careful: discarded changes cannot be recovered from the project history.
 
-The Git Quick Reference in `course/Git-Quick-Reference.md` shows where to find these controls. Make it a habit to check the Source Control view before switching branches. The lesson takes two seconds. Recovering from an accidental discard does not.
+The [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet) shows where to find these controls. Make it a habit to check the Source Control view before switching branches. The lesson takes two seconds. Recovering from an accidental discard does not.
 
 ## Why This Matters For FRC
 

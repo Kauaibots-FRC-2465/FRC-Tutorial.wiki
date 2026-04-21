@@ -22,7 +22,7 @@ A failing test is information, not an emergency. Work calmly.
 
 ### 3. The simulator launched but nothing visible is happening
 
-First check that the simulator is actually running. Look at the VS Code terminal panel for a line that says the robot is running or that WPILib has started. If you do not see that, the launch may have failed silently — check the output for an error message.
+First check that the simulator is actually running. Look at the bottom panel in VS Code for the WPILib task output. In most setups, that output appears in a terminal tab. If you do not see a line saying the robot is running or that WPILib has started, the launch may have failed. Read the task output for an error message.
 
 If the simulator launched but dashboard values are not moving, the robot may be in Disabled mode. Use the simulated DriverStation (or the WPILib sim dashboard) to enable it. See [Using WPILib Simulation](Using-WPILib-Simulation) for a walkthrough of the simulation controls.
 
@@ -30,11 +30,11 @@ If you see a dashboard but no values are populating, the code that publishes the
 
 ### 4. VS Code shows warnings or red underlines but the build still passes
 
-VS Code's editor and the Gradle build system sometimes disagree slightly. The editor may show a red underline while the actual build succeeds. This can happen after switching branches, after adding new files, or when the editor index is out of date. If the build and tests pass, the editor warning is usually not a problem. Try reloading the VS Code window (Ctrl+Shift+P → "Developer: Reload Window") to force the editor to reindex the project.
+VS Code's editor and the Gradle build system sometimes disagree slightly. The editor may show a red underline while the actual build succeeds. This can happen after switching branches, after adding new files, or when the editor index is out of date. If the build and tests pass, the editor warning is usually not a problem. Try reloading the VS Code window. Press Ctrl+Shift+P, then choose "Developer: Reload Window" to force the editor to reindex the project.
 
 ## When the Branch Looks Wrong
 
-If the code you are reading does not match the lesson, check the active branch first. Look at the branch name in the VS Code status bar at the bottom of the screen, or open Git Graph to see which branch is highlighted. If you are on the wrong branch, switch to the correct one. See Lesson 00 and [course/Git-Quick-Reference.md](../course/Git-Quick-Reference.md) for how to check and switch branches safely.
+If the code you are reading does not match the lesson, check the active branch first. Look at the branch name in the VS Code status bar at the bottom of the screen, or open Git Graph to see which branch is highlighted. If you are on the wrong branch, switch to the correct one. See Lesson 00 and the [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet) for how to check and switch branches safely.
 
 ## When You Are Stuck
 

@@ -28,7 +28,7 @@ You do not need to become a Gradle expert, but you do need a mental model of wha
 
 - `build.gradle`
 - `settings.gradle`
-- `course/Gradle-Cheat-Sheet.md`
+- [Git and Gradle Cheat Sheet](Git-and-Gradle-Cheat-Sheet)
 
 ## Focus Questions
 
