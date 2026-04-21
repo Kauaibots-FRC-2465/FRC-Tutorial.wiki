@@ -42,37 +42,65 @@ It is written for students who may be completely new to Java and new to robot co
 - `AI-Prompting-and-Code-Review-Checklist`
 
 Each lesson has two pages in the wiki menu:
-- `Lesson Overview XX - ...`: the short guide page for that lesson
-- `Lesson Reading XX - ...`: the longer student reading page for that lesson
+- `01 Lesson Overview: ...`: the short guide page for that lesson
+- `01 Reading Material: ...`: the longer student reading page for that lesson
 
-The names are arranged so the overview page appears before the reading page in the menu.
+The number comes first so the two pages for one lesson stay together in the menu. The visible labels use a colon in the page heading and sidebar, while the underlying filenames use a Windows-safe dash.
 
 ## Lessons
 
-- Lesson Overview 00 - Tooling and Course Workflow
-- Lesson Overview 01 - Java Program Structure and Project Layout
-- Lesson Overview 02 - Values, Variables, and Primitives
-- Lesson Overview 03 - Reference Types, Wrappers, and Strings
-- Lesson Overview 04 - Methods, Fields, and Constructors
-- Lesson Overview 05 - Control Flow and Tracing
-- Lesson Overview 06 - Static, Final, Enums, and Constants
-- Lesson Overview 07 - Arrays, Lists, and Maps
-- Lesson Overview 08 - Generics and Common Type Patterns
-- Lesson Overview 09 - Interfaces, Access, and Composition
-- Lesson Overview 10 - Lambdas, Method References, and Providers
-- Lesson Overview 11 - Mutability, Immutability, and Object Lifetime
-- Lesson Overview 12 - Errors and Debugging Output
-- Lesson Overview 13 - Unit Tests and Test Doubles
-- Lesson Overview 14 - Gradle and How Projects Run
-- Lesson Overview 15 - Git for Working Programmers
-- Lesson Overview 16 - Command-Based Project Structure
-- Lesson Overview 17 - Robot Lifecycle and Telemetry
-- Lesson Overview 18 - Fake IO and Hardware Boundaries
-- Lesson Overview 19 - Subsystems and State Ownership
-- Lesson Overview 20 - Commands, Basics, and Default Behavior
-- Lesson Overview 21 - Triggers, Scheduler, and Requirements
-- Lesson Overview 22 - Command Composition and Autonomous
-- Lesson Overview 23 - Sensors, Units, and Data Flow
-- Lesson Overview 24 - WPILib Simulation
-- Lesson Overview 25 - AI-Assisted Feature Design
-- Lesson Overview 26 - Integrated Tutorial Robot
+- [00 Lesson Overview: Tooling and Course Workflow](<00 Lesson Overview - Tooling and Course Workflow>)
+- [00 Reading Material: Tooling and Course Workflow](<00 Reading Material - Tooling and Course Workflow>)
+- [01 Lesson Overview: Java Program Structure and Project Layout](<01 Lesson Overview - Java Program Structure and Project Layout>)
+- [01 Reading Material: Java Program Structure and Project Layout](<01 Reading Material - Java Program Structure and Project Layout>)
+- [02 Lesson Overview: Values, Variables, and Primitives](<02 Lesson Overview - Values, Variables, and Primitives>)
+- [02 Reading Material: Values, Variables, and Primitives](<02 Reading Material - Values, Variables, and Primitives>)
+- [03 Lesson Overview: Reference Types, Wrappers, and Strings](<03 Lesson Overview - Reference Types, Wrappers, and Strings>)
+- [03 Reading Material: Reference Types, Wrappers, and Strings](<03 Reading Material - Reference Types, Wrappers, and Strings>)
+- [04 Lesson Overview: Methods, Fields, and Constructors](<04 Lesson Overview - Methods, Fields, and Constructors>)
+- [04 Reading Material: Methods, Fields, and Constructors](<04 Reading Material - Methods, Fields, and Constructors>)
+- [05 Lesson Overview: Control Flow and Tracing](<05 Lesson Overview - Control Flow and Tracing>)
+- [05 Reading Material: Control Flow and Tracing](<05 Reading Material - Control Flow and Tracing>)
+- [06 Lesson Overview: Static, Final, Enums, and Constants](<06 Lesson Overview - Static, Final, Enums, and Constants>)
+- [06 Reading Material: Static, Final, Enums, and Constants](<06 Reading Material - Static, Final, Enums, and Constants>)
+- [07 Lesson Overview: Arrays, Lists, and Maps](<07 Lesson Overview - Arrays, Lists, and Maps>)
+- [07 Reading Material: Arrays, Lists, and Maps](<07 Reading Material - Arrays, Lists, and Maps>)
+- [08 Lesson Overview: Generics and Common Type Patterns](<08 Lesson Overview - Generics and Common Type Patterns>)
+- [08 Reading Material: Generics and Common Type Patterns](<08 Reading Material - Generics and Common Type Patterns>)
+- [09 Lesson Overview: Interfaces, Access, and Composition](<09 Lesson Overview - Interfaces, Access, and Composition>)
+- [09 Reading Material: Interfaces, Access, and Composition](<09 Reading Material - Interfaces, Access, and Composition>)
+- [10 Lesson Overview: Lambdas, Method References, and Providers](<10 Lesson Overview - Lambdas, Method References, and Providers>)
+- [10 Reading Material: Lambdas, Method References, and Providers](<10 Reading Material - Lambdas, Method References, and Providers>)
+- [11 Lesson Overview: Mutability, Immutability, and Object Lifetime](<11 Lesson Overview - Mutability, Immutability, and Object Lifetime>)
+- [11 Reading Material: Mutability, Immutability, and Object Lifetime](<11 Reading Material - Mutability, Immutability, and Object Lifetime>)
+- [12 Lesson Overview: Errors and Debugging Output](<12 Lesson Overview - Errors and Debugging Output>)
+- [12 Reading Material: Errors and Debugging Output](<12 Reading Material - Errors and Debugging Output>)
+- [13 Lesson Overview: Unit Tests and Test Doubles](<13 Lesson Overview - Unit Tests and Test Doubles>)
+- [13 Reading Material: Unit Tests and Test Doubles](<13 Reading Material - Unit Tests and Test Doubles>)
+- [14 Lesson Overview: Gradle and How Projects Run](<14 Lesson Overview - Gradle and How Projects Run>)
+- [14 Reading Material: Gradle and How Projects Run](<14 Reading Material - Gradle and How Projects Run>)
+- [15 Lesson Overview: Git for Working Programmers](<15 Lesson Overview - Git for Working Programmers>)
+- [15 Reading Material: Git for Working Programmers](<15 Reading Material - Git for Working Programmers>)
+- [16 Lesson Overview: Command-Based Project Structure](<16 Lesson Overview - Command-Based Project Structure>)
+- [16 Reading Material: Command-Based Project Structure](<16 Reading Material - Command-Based Project Structure>)
+- [17 Lesson Overview: Robot Lifecycle and Telemetry](<17 Lesson Overview - Robot Lifecycle and Telemetry>)
+- [17 Reading Material: Robot Lifecycle and Telemetry](<17 Reading Material - Robot Lifecycle and Telemetry>)
+- [18 Lesson Overview: Fake IO and Hardware Boundaries](<18 Lesson Overview - Fake IO and Hardware Boundaries>)
+- [18 Reading Material: Fake IO and Hardware Boundaries](<18 Reading Material - Fake IO and Hardware Boundaries>)
+- [19 Lesson Overview: Subsystems and State Ownership](<19 Lesson Overview - Subsystems and State Ownership>)
+- [19 Reading Material: Subsystems and State Ownership](<19 Reading Material - Subsystems and State Ownership>)
+- [20 Lesson Overview: Command Basics and Default Behavior](<20 Lesson Overview - Command Basics and Default Behavior>)
+- [20 Reading Material: Command Basics and Default Behavior](<20 Reading Material - Command Basics and Default Behavior>)
+- [21 Lesson Overview: Triggers, Scheduler, and Requirements](<21 Lesson Overview - Triggers, Scheduler, and Requirements>)
+- [21 Reading Material: Triggers, Scheduler, and Requirements](<21 Reading Material - Triggers, Scheduler, and Requirements>)
+- [22 Lesson Overview: Command Composition and Autonomous](<22 Lesson Overview - Command Composition and Autonomous>)
+- [22 Reading Material: Command Composition and Autonomous](<22 Reading Material - Command Composition and Autonomous>)
+- [23 Lesson Overview: Sensors, Units, and Data Flow](<23 Lesson Overview - Sensors, Units, and Data Flow>)
+- [23 Reading Material: Sensors, Units, and Data Flow](<23 Reading Material - Sensors, Units, and Data Flow>)
+- [24 Lesson Overview: WPILib Simulation](<24 Lesson Overview - WPILib Simulation>)
+- [24 Reading Material: WPILib Simulation](<24 Reading Material - WPILib Simulation>)
+- [25 Lesson Overview: AI-Assisted Feature Design](<25 Lesson Overview - AI-Assisted Feature Design>)
+- [25 Reading Material: AI-Assisted Feature Design](<25 Reading Material - AI-Assisted Feature Design>)
+- [26 Lesson Overview: Integrated Tutorial Robot](<26 Lesson Overview - Integrated Tutorial Robot>)
+- [26 Reading Material: Integrated Tutorial Robot](<26 Reading Material - Integrated Tutorial Robot>)
+
