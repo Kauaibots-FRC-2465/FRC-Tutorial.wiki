@@ -19,7 +19,7 @@ Run: use the VS Code WPILib command palette and choose `Test Robot Code` and `Si
 ## Read First
 
 - `src/main/java/frc/robot/telemetry/RobotStatusPublisher.java`
-- `wiki-src/AI-Prompting-and-Code-Review-Checklist.md`
+- [AI Prompting and Code Review Checklist](AI-Prompting-and-Code-Review-Checklist)
 
 ## Questions to Answer
 

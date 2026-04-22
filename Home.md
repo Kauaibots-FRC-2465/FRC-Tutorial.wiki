@@ -2,7 +2,7 @@
 
 This wiki supports a branch-based course for learning how to read, test, and modify FRC robot code in Java.
 
-It is written for students who may be completely new to Java and new to robot code. Each lesson lives on its own Git branch. In this course, a branch is just a saved version of the project for one lesson. WPILib is the main software library used in FRC robot programs.
+This wiki is written for you if you are completely new to Java, new to robot code, or both. Each lesson lives on its own Git branch. Here, a branch is just a saved version of the project for one lesson. WPILib is the main software library used in FRC robot programs.
 
 ## How To Use The Course
 
@@ -18,14 +18,14 @@ If something fails or behaves unexpectedly, see [When Something Goes Wrong](When
 
 ## Course Structure
 
-- Tools and workflow come first, so students can actually open and run the lessons.
+- Tools and workflow come first, so you can actually open and run the lessons.
 - Java reading foundations come next, so the syntax is less mysterious.
 - Gradle and Git basics are taught before team work depends on them.
 - Lessons `00` through `15` are the Java-first block of the course.
 - The first intentionally FRC-specific framework lesson is `Lesson-16`.
-- WPILib and command-based robot structure come after students can already read Java. Command-based is a common WPILib project style built around subsystems and commands.
+- WPILib and command-based robot structure come after you can already read Java. Command-based is a common WPILib project style built around subsystems and commands.
 - Fake IO and simulation come before any real robot is required.
-- AI-assisted design comes near the end, after students can check code carefully and explain what it does.
+- AI-assisted design comes near the end, after you can check code carefully and explain what it does.
 
 ## Core Tools
 
@@ -49,7 +49,7 @@ If something fails or behaves unexpectedly, see [When Something Goes Wrong](When
 
 Each lesson has two pages in the wiki menu:
 - `01 Lesson Overview: ...`: the short guide page for that lesson
-- `01 Reading Material: ...`: the longer student reading page for that lesson
+- `01 Reading Material: ...`: the longer reading page for that lesson
 
 The number comes first so the two pages for one lesson stay together in the menu. The visible labels use a colon in the page heading and sidebar, while the underlying filenames use a Windows-safe dash.
 
@@ -109,4 +109,3 @@ The number comes first so the two pages for one lesson stay together in the menu
 - [25 Reading Material: AI-Assisted Feature Design](<25 Reading Material - AI-Assisted Feature Design>)
 - [26 Lesson Overview: Integrated Tutorial Robot](<26 Lesson Overview - Integrated Tutorial Robot>)
 - [26 Reading Material: Integrated Tutorial Robot](<26 Reading Material - Integrated Tutorial Robot>)
-

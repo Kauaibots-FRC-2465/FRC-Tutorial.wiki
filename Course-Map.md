@@ -9,7 +9,7 @@ These lessons teach how to open the project, move between lesson snapshots, and 
 
 ## Phase 1: Java Reading Foundations
 
-These lessons teach the Java ideas students need in order to read real robot code without guessing.
+These lessons teach the Java ideas you need in order to read real robot code without guessing.
 
 - `lesson-02-values-variables-and-primitives`: built-in value types such as numbers, true or false values, and single characters.
 - `lesson-03-reference-types-wrappers-and-strings`: objects, text, `null`, and the difference between a value and a reference to an object.
@@ -31,7 +31,7 @@ These lessons explain the tools that keep the project organized and runnable.
 - `lesson-14-gradle-and-how-projects-run`: what the build system does when you build, test, or simulate the project.
 - `lesson-15-git-for-working-programmers`: how to move between branches and save your own work safely using Source Control and Git Graph.
 
-Lessons `00` through `15` are the Java-first block of the course. Students who already know Java can often move through that block faster, but lesson `16` is the intended common starting point for the FRC-specific framework lessons.
+Lessons `00` through `15` are the Java-first block of the course. If you already know Java, you can often move through that block faster, but lesson `16` is the intended common starting point for the FRC-specific framework lessons.
 
 ## Phase 3: WPILib and Command-Based Design
 

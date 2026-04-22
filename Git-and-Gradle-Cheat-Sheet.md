@@ -4,7 +4,7 @@
 
 Git keeps a history of the code. In this course, each lesson lives on its own branch, which means its own saved version of the project.
 
-Students should use the VS Code Source Control view in the activity bar and the Git Graph extension instead of typing Git commands in the terminal.
+Use the VS Code Source Control view in the activity bar and the Git Graph extension instead of typing Git commands in the terminal.
 
 - Source Control view: the place in VS Code where you see changed files, staged files, and the commit message box
 - Git Graph: the branch and history viewer used in this course
